@@ -1,5 +1,14 @@
 # Source Code Localization Notes / 源代码本地化说明 / ソースコードローカライズ説明
 
+
+## Notice / 声明 / 注意
+
+This repository is organized for learning, errata review, and localization. The original code copyright belongs to the original authors and publisher.
+
+本仓库为学习、勘误和本地化整理，原始代码版权归原作者和出版社所有。
+
+本リポジトリは学習・正誤確認・ローカライズ整理のためのものであり、元コードの著作権は原著者および出版社に帰属します。
+
 ## Purpose / 工作原因 / 作業の理由
 
 This directory contains sample source code packages for the “Plain Language” machine learning and deep learning math books. The original code comments and runtime logs were mainly in Japanese, which made the examples less convenient for Chinese and English readers to study, verify, and run in a modern Python environment.

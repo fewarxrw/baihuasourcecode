@@ -4,6 +4,7 @@
 # - Replaced np.int, removed in newer NumPy versions, with int / 将新版 NumPy 已删除的 np.int 替换为 int / NumPy新版本で削除されたnp.intをintへ置換
 # - Added a note that pure NumPy training can take time / 增加纯 NumPy 长时间训练的提示注释 / 純NumPyの長時間学習であることを示す注意コメントを追加
 # - The core algorithm and training logic are unchanged / 未改变算法和训练处理主体 / アルゴリズムと学習処理の本体は変更していません
+# Notice: this repository is organized for learning, errata review, and localization; the original code copyright belongs to the original authors and publisher / 声明：本仓库为学习、勘误和本地化整理，原始代码版权归原作者和出版社所有 / 注意: 本リポジトリは学習・正誤確認・ローカライズ整理のためのものであり、元コードの著作権は原著者および出版社に帰属します
 
 import numpy as np
 import math

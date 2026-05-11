@@ -4,6 +4,7 @@
 # - Replaced the old MNIST URL that returns 404 with an equivalent Google Cloud Storage mirror / 将返回 404 的旧 MNIST 下载地址改为同格式的 Google Cloud Storage 镜像 / 404になる旧MNIST配布URLを同形式のGoogle Cloud Storageミラーへ変更
 # - Added a note that pure NumPy CNN training is slow / 增加纯 NumPy CNN 训练较慢的提示注释 / 純NumPyのCNN学習が遅いことを示す注意コメントを追加
 # - The core algorithm and training logic are unchanged / 未改变算法和训练处理主体 / アルゴリズムと学習処理の本体は変更していません
+# Notice: this repository is organized for learning, errata review, and localization; the original code copyright belongs to the original authors and publisher / 声明：本仓库为学习、勘误和本地化整理，原始代码版权归原作者和出版社所有 / 注意: 本リポジトリは学習・正誤確認・ローカライズ整理のためのものであり、元コードの著作権は原著者および出版社に帰属します
 
 import numpy as np
 import math
